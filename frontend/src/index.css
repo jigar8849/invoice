@@ -1,0 +1,136 @@
+:root {
+  --primary-color: #B0EB4D;
+  --bg-color: #f8f9fa;
+  --sidebar-width: 260px;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1b;
+}
+
+/* Sidebar Custom Layout */
+.app-wrapper {
+  display: flex;
+}
+
+.sidebar-container {
+  width: var(--sidebar-width);
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  border-right: 1px solid #dee2e6;
+  padding: 1.5rem;
+  z-index: 1000;
+}
+
+.main-wrapper {
+  flex: 1;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.topbar {
+  height: 70px;
+  background-color: white;
+  border-bottom: 1px solid #dee2e6;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Bootstrap Overrides for Monefy Look */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #1a1a1b !important;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #9bd63d !important;
+  border-color: #9bd63d !important;
+}
+
+.btn-outline-secondary {
+  border-radius: 8px;
+  border-color: #dee2e6;
+  color: #6c757d;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+}
+
+.table thead th {
+  background-color: white;
+  color: #6c757d;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+  padding: 1rem;
+}
+
+.table td {
+  padding: 1.25rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #6c757d;
+  margin-bottom: 0.25rem;
+  transition: all 0.2s;
+  font-weight: 400;
+}
+
+.sidebar-link:hover {
+  background-color: #f8f9fa;
+  color: #1a1a1b;
+}
+
+.sidebar-link.active {
+  background-color: #f3f4f6;
+  color: #1a1a1b;
+  font-weight: 600;
+}
+
+.badge {
+  padding: 0.5rem 0.85rem;
+  font-weight: 600;
+  border-radius: 50rem;
+}
+
+.badge-draft {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-paid {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #334155;
+}
+
+.progress-bar {
+  background-color: var(--primary-color);
+}
